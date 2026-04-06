@@ -4,7 +4,7 @@ import streamlit as st
 import altair as alt
 import base64
 
-st.set_page_config(page_title="WASI-MLarth Runtime Benchmark-Demo", page_icon="⚡", layout="wide")
+st.set_page_config(page_title="WASI-MLarth Runtime Benchmarking-Demo", page_icon="⚡", layout="wide")
 
 DEFAULT_CSV = Path(__file__).with_name("benchmark_results_unified.csv")
 LOGO_PATH = Path(__file__).with_name("hpcNexus_logo.png")
